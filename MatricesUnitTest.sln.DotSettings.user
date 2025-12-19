@@ -1,0 +1,60 @@
+﻿<wpf:ResourceDictionary xml:space="preserve" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:s="clr-namespace:System;assembly=mscorlib" xmlns:ss="urn:shemas-jetbrains-com:settings-storage-xaml" xmlns:wpf="http://schemas.microsoft.com/winfx/2006/xaml/presentation">
+	<s:String x:Key="/Default/CodeInspection/ExcludedFiles/FilesAndFoldersToSkip2/=7020124F_002D9FFC_002D4AC3_002D8F3D_002DAAB8E0240759_002Ff_003AAssert_002Ecs_002Fl_003A_002E_002E_003F_002E_002E_003FAppData_003FRoaming_003FJetBrains_003FRider2024_002E2_003Fresharper_002Dhost_003FDecompilerCache_003Fdecompiler_003Fd0e65377bc494d67be26c56e681419f076e00_003Fd2_003F5e717d9d_003FAssert_002Ecs/@EntryIndexedValue">ForceIncluded</s:String>
+	<s:String x:Key="/Default/CodeInspection/ExcludedFiles/FilesAndFoldersToSkip2/=7020124F_002D9FFC_002D4AC3_002D8F3D_002DAAB8E0240759_002Ff_003AAssert_002Ecs_002Fl_003A_002E_002E_003F_002E_002E_003FAppData_003FRoaming_003FJetBrains_003FRider2024_002E2_003Fresharper_002Dhost_003FSourcesCache_003F46a322d26154b982566e1817203e5452c91223f93b0e392d9c5b4806696fdc1_003FAssert_002Ecs/@EntryIndexedValue">ForceIncluded</s:String>
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=8eebe8fe_002D0f41_002D4bbe_002D95cc_002Db7deb98d4dd5/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" Name="Session" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;&#xD;
+  &lt;TestAncestor&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::D9B5C34F-CEC1-4529-BDFC-D69C8335A471::net7.0::MatricesUnitTest.Tests.Test1&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::D9B5C34F-CEC1-4529-BDFC-D69C8335A471::net7.0::Maths_Matrices.Tests.Tests01_NewMatrices&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::D9B5C34F-CEC1-4529-BDFC-D69C8335A471::net7.0::Maths_Matrices.Tests.Tests02_CopyAndModifyMatrices&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::D9B5C34F-CEC1-4529-BDFC-D69C8335A471::net7.0::Maths_Matrices.Tests.Tests03_IdentityMatrices&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::D9B5C34F-CEC1-4529-BDFC-D69C8335A471::net7.0::Maths_Matrices.Tests.Tests04_ScalarMultiplication&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::D9B5C34F-CEC1-4529-BDFC-D69C8335A471::net7.0::Maths_Matrices.Tests.Tests05_MatricesAddAndSubtract&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::D9B5C34F-CEC1-4529-BDFC-D69C8335A471::net7.0::Maths_Matrices.Tests.Tests06_MatricesMultiplication&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::D9B5C34F-CEC1-4529-BDFC-D69C8335A471::net7.0::Maths_Matrices.Tests.Tests07_TransposeMatrices&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::D9B5C34F-CEC1-4529-BDFC-D69C8335A471::net7.0::Maths_Matrices.Tests.Tests08_ElementaryOperations&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::D9B5C34F-CEC1-4529-BDFC-D69C8335A471::net7.0::Maths_Matrices.Tests.Tests09_AugmentedMatricesAndSplit&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::D9B5C34F-CEC1-4529-BDFC-D69C8335A471::net7.0::Maths_Matrices.Tests.Tests10_RowReduction&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::D9B5C34F-CEC1-4529-BDFC-D69C8335A471::net7.0::Maths_Matrices.Tests.Tests11_InvertMatricesUsingRowReduction&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::D9B5C34F-CEC1-4529-BDFC-D69C8335A471::net7.0::Maths_Matrices.Tests.Tests12_SubMatrices&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::D9B5C34F-CEC1-4529-BDFC-D69C8335A471::net7.0::Maths_Matrices.Tests.Tests13_Determinants&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::D9B5C34F-CEC1-4529-BDFC-D69C8335A471::net7.0::Maths_Matrices.Tests.Tests14_AdjugateMatrices&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::D9B5C34F-CEC1-4529-BDFC-D69C8335A471::net7.0::Maths_Matrices.Tests.Tests19_TransformLocalScale.TestDefaultValues&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::D9B5C34F-CEC1-4529-BDFC-D69C8335A471::net7.0::Maths_Matrices.Tests.Tests19_TransformLocalScale&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::D9B5C34F-CEC1-4529-BDFC-D69C8335A471::net7.0::Maths_Matrices.Tests.Tests20_TransformLocalEverything&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::D9B5C34F-CEC1-4529-BDFC-D69C8335A471::net7.0::Maths_Matrices.Tests.Tests21_TransformSetParentAndCheckWorldPosition&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::D9B5C34F-CEC1-4529-BDFC-D69C8335A471::net7.0::Maths_Matrices.Tests.Tests22_TransformChangeWorldPosition&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::D9B5C34F-CEC1-4529-BDFC-D69C8335A471::net7.0::Maths_Matrices.Tests.Tests23_NewQuaternions&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::D9B5C34F-CEC1-4529-BDFC-D69C8335A471::net7.0::Maths_Matrices.Tests.Tests24_QuaternionsAngleAxis&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::D9B5C34F-CEC1-4529-BDFC-D69C8335A471::net7.0::Maths_Matrices.Tests.Tests25_QuaternionsMultiplication&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::D9B5C34F-CEC1-4529-BDFC-D69C8335A471::net7.0::Maths_Matrices.Tests.Tests26_QuaternionsPointRotation&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::D9B5C34F-CEC1-4529-BDFC-D69C8335A471::net7.0::Maths_Matrices.Tests.Tests27_QuaternionsMatrix&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::D9B5C34F-CEC1-4529-BDFC-D69C8335A471::net7.0::Maths_Matrices.Tests.Tests28_QuaternionsEulerConversions&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::D9B5C34F-CEC1-4529-BDFC-D69C8335A471::net7.0::Maths_Matrices.Tests.Tests29_TransformGetLocalRotationAsQuaternion&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::D9B5C34F-CEC1-4529-BDFC-D69C8335A471::net7.0::Maths_Matrices.Tests.Tests30_TransformSetLocalRotationAsQuaternion&lt;/TestId&gt;&#xD;
+  &lt;/TestAncestor&gt;&#xD;
+&lt;/SessionState&gt;</s:String>
+	
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=fa978917_002Dba13_002D48eb_002D8d43_002D556d41468be7/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" IsActive="True" Name="Test1" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;&#xD;
+  &lt;TestAncestor&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::D9B5C34F-CEC1-4529-BDFC-D69C8335A471::net7.0::MatricesUnitTest.Tests.Test1&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::D9B5C34F-CEC1-4529-BDFC-D69C8335A471::net7.0::Maths_Matrices.Tests.Tests01_NewMatrices&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::D9B5C34F-CEC1-4529-BDFC-D69C8335A471::net7.0::Maths_Matrices.Tests.Tests02_CopyAndModifyMatrices&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::D9B5C34F-CEC1-4529-BDFC-D69C8335A471::net7.0::Maths_Matrices.Tests.Tests03_IdentityMatrices&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::D9B5C34F-CEC1-4529-BDFC-D69C8335A471::net7.0::Maths_Matrices.Tests.Tests04_ScalarMultiplication&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::D9B5C34F-CEC1-4529-BDFC-D69C8335A471::net7.0::Maths_Matrices.Tests.Tests05_MatricesAddAndSubtract&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::D9B5C34F-CEC1-4529-BDFC-D69C8335A471::net7.0::Maths_Matrices.Tests.Tests06_MatricesMultiplication&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::D9B5C34F-CEC1-4529-BDFC-D69C8335A471::net7.0::Maths_Matrices.Tests.Tests07_TransposeMatrices&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::D9B5C34F-CEC1-4529-BDFC-D69C8335A471::net7.0::Maths_Matrices.Tests.Tests08_ElementaryOperations&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::D9B5C34F-CEC1-4529-BDFC-D69C8335A471::net7.0::Maths_Matrices.Tests.Tests09_AugmentedMatricesAndSplit&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::D9B5C34F-CEC1-4529-BDFC-D69C8335A471::net7.0::Maths_Matrices.Tests.Tests10_RowReduction&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::D9B5C34F-CEC1-4529-BDFC-D69C8335A471::net7.0::Maths_Matrices.Tests.Tests11_InvertMatricesUsingRowReduction&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::D9B5C34F-CEC1-4529-BDFC-D69C8335A471::net7.0::Maths_Matrices.Tests.Tests12_SubMatrices&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::D9B5C34F-CEC1-4529-BDFC-D69C8335A471::net7.0::Maths_Matrices.Tests.Tests13_Determinants&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::D9B5C34F-CEC1-4529-BDFC-D69C8335A471::net7.0::Maths_Matrices.Tests.Tests14_AdjugateMatrices&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::D9B5C34F-CEC1-4529-BDFC-D69C8335A471::net7.0::Maths_Matrices.Tests.Tests15_InvertMatricesUsingDeterminant&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::D9B5C34F-CEC1-4529-BDFC-D69C8335A471::net7.0::Maths_Matrices.Tests.Tests16_TransformationMatrices&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::D9B5C34F-CEC1-4529-BDFC-D69C8335A471::net7.0::Maths_Matrices.Tests.Tests17_TransformLocalPosition&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::D9B5C34F-CEC1-4529-BDFC-D69C8335A471::net7.0::Maths_Matrices.Tests.Tests18_TransformLocalRotations&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::D9B5C34F-CEC1-4529-BDFC-D69C8335A471::net7.0::Maths_Matrices.Tests.Tests19_TransformLocalScale&lt;/TestId&gt;&#xD;
+  &lt;/TestAncestor&gt;&#xD;
+&lt;/SessionState&gt;</s:String></wpf:ResourceDictionary>
